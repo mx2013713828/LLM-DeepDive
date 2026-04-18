@@ -2,12 +2,13 @@
 LLM DeepDive: Phase 1 - LoRA Inference
 目标: 验证 SFT 训练效果，测试 LoRA Adapter 是否生效。
 """
-
+import os
+os.environ['UNSLOTH_USE_MODELSCOPE'] = '1'
 from unsloth import FastLanguageModel
 import torch
 
 # ==================== 1. 配置路径 ====================
-model_name = "Models/Qwen2.5-3B-Instruct"
+model_name = "Models/Qwen2.5-3B-SFT-Merged"
 lora_path = "Labs/Fine-tuning/outputs/qwen2.5-3b-alpaca-lora"
 
 # ==================== 2. 加载模型与分词器 ====================

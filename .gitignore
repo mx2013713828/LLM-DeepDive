@@ -1,0 +1,8 @@
+## Dont need
+Models/
+unsloth_compiled_cache/
+wandb/
+Datasets/
+Labs/Fine-tuning/outputs/
+
+Labs/Alignment/outputs/
